@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+  background-image:
+    radial-gradient(60rem 60rem at 110% -10%, rgba(56, 189, 248, 0.14), transparent 60%),
+    radial-gradient(50rem 50rem at -10% 110%, rgba(168, 85, 247, 0.14), transparent 55%);
+  background-attachment: fixed;
+}
+
+/* Slim scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.35) transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+
+/* Markdown answer styling */
+.prose-chat p {
+  @apply mb-3 leading-relaxed;
+}
+.prose-chat ul {
+  @apply mb-3 list-disc space-y-1 pl-5;
+}
+.prose-chat ol {
+  @apply mb-3 list-decimal space-y-1 pl-5;
+}
+.prose-chat h1,
+.prose-chat h2,
+.prose-chat h3 {
+  @apply mb-2 mt-3 font-semibold;
+}
+.prose-chat code {
+  @apply rounded bg-slate-800/80 px-1.5 py-0.5 text-[0.85em] text-sky-300;
+}
+.prose-chat pre {
+  @apply mb-3 overflow-x-auto rounded-lg bg-slate-900/80 p-3 text-sm;
+}
+.prose-chat a {
+  @apply text-sky-400 underline underline-offset-2;
+}
+.prose-chat strong {
+  @apply font-semibold text-white;
+}
+.prose-chat > :last-child {
+  margin-bottom: 0;
+}
